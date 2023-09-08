@@ -1,3 +1,10 @@
+
+
+### Steps
+* The First step we had to take in this lab was to get our USB with ESXI 8 on it and plug it into our Super Micro Servers.
+* After we did this we went back to our workstation and 
+
+### Deliverables
 Deliverable 1
 
 ![Capture](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/01c0367f-24a3-405a-8ac4-f6d49ca6cfba)
