@@ -14,9 +14,11 @@
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/78f2678d-32a2-41a2-8f79-f9ed7c3e0881)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b268047c-b5d3-4f7e-93a2-0eec126c7482)
 ## VCenter Installation & Licensing
-
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f8bb9882-64dc-4491-b78c-6bf1921bc86c)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/79b628aa-06f4-4b2b-a9bb-60cb9ae9b9e2)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c8e0fcb8-9918-4456-8228-825b9bb87f3d)
 ## SSO Integration
-
-# Deliverables
-
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/efce8f92-5bda-4764-9c20-3d193a90d5e9)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/abcf8eb8-d141-4e59-8260-fa2ea96cd03c)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8ae3f0d5-60ee-4668-a0a3-3d266896fb20)
 # Comments/Concerns
