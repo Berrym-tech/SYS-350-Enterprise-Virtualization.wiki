@@ -8,6 +8,13 @@ Our next setup was for setting up our AD workstation. We first had to make sure 
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/35ef5b74-dfb6-43d0-81c3-df91a860fea7)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/35b579c7-8b3e-40c1-b802-e5cafc3d0ab7)
+
+After updating everything, we had to set up our networks with IP, Gateway, and an initial DNS. I did this by locating the Network Icon in the bottom right and going to edit the connection properties
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/18b52773-fb1c-452f-bd73-a8475cc204f2)
+
+After this was complete I installed the ADDS tools from the management dropdown when you are in server manager.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/65239cba-cda0-4c54-873f-1fec6056c7b1)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4c24c467-9c76-4874-9564-5693b4416958)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a1a0b615-36ae-4ddf-8349-a0721aab6e42)
