@@ -43,6 +43,9 @@ Lastly we had to make it so that our Vcenter could connect to our new domain. To
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/efce8f92-5bda-4764-9c20-3d193a90d5e9)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/abcf8eb8-d141-4e59-8260-fa2ea96cd03c)
+
+Once you configured and restarted the service, you could then add Domain Admins to the Vcenter Administrators Group.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8ae3f0d5-60ee-4668-a0a3-3d266896fb20)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d44ef599-43db-42c8-b81e-9a39810081ec)
 # Comments/Concerns
