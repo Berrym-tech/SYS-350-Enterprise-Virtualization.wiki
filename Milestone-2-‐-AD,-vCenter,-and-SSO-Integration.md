@@ -49,3 +49,5 @@ Once you configured and restarted the service, you could then add Domain Admins 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8ae3f0d5-60ee-4668-a0a3-3d266896fb20)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d44ef599-43db-42c8-b81e-9a39810081ec)
 # Comments/Concerns
+
+As for some issues that arose from this lab, I struggled the most with updating Vcenter because for some reason my computer kept throwing errors every time I decided to try and update it. This was very frustrating so I had to compose myself, look at anything that could cause the system to throw an error, and fix it. For me, this was fixing the Date and time, syncing it then trying to prep it and not Prep then install it. Once I did this I was allowed to update Vcenter. Otherwise, this was a very straight forward lab.
