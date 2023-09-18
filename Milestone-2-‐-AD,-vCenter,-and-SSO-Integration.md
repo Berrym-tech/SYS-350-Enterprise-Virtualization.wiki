@@ -27,6 +27,8 @@ After this was done and I promoted the server to a domain controller, I went and
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1a8b3530-94f2-48ac-aa79-2a39e2a52f20)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b381686a-ea81-43da-a9ea-c6f8bf90ac79)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/78f2678d-32a2-41a2-8f79-f9ed7c3e0881)
+After this was done I went into the command line for my AD Workstation and ran the following commands to see my DNS records.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b268047c-b5d3-4f7e-93a2-0eec126c7482)
 ## VCenter Installation & Licensing
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f8bb9882-64dc-4491-b78c-6bf1921bc86c)
