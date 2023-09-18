@@ -1,6 +1,7 @@
 # Instructions
 ## Add Server 19 and VCSA ISOs to DataStore 2
 For this portion of the lab, we needed to Enable SSH so we could SSH into our ESXI server from our MGMT01 workstation. The photo below shows the exact commands used to wget the files we needed to get from the cybershare.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/24c1eac1-9e71-4563-8be2-85d47b451677)
 ## AD-350
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/35ef5b74-dfb6-43d0-81c3-df91a860fea7)
