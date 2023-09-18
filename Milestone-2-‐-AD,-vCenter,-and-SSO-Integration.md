@@ -4,6 +4,8 @@ For this portion of the lab, we needed to Enable SSH so we could SSH into our ES
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/24c1eac1-9e71-4563-8be2-85d47b451677)
 ## AD-350
+Our next setup was for setting up our AD workstation. We first had to make sure everything was sys-prepped and fully updated.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/35ef5b74-dfb6-43d0-81c3-df91a860fea7)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/35b579c7-8b3e-40c1-b802-e5cafc3d0ab7)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/65239cba-cda0-4c54-873f-1fec6056c7b1)
