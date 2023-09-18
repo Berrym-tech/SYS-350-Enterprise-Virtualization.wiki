@@ -17,7 +17,11 @@ After this was complete I installed the ADDS tools from the management dropdown 
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/65239cba-cda0-4c54-873f-1fec6056c7b1)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4c24c467-9c76-4874-9564-5693b4416958)
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a1a0b615-36ae-4ddf-8349-a0721aab6e42)
+
+After this was done and I promoted the server to a domain controller, I went and set up a Forest for my DNS. I did this by creating a reverse lookup zone and then creating A records with attached PTR records as shown below.
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5bdd4795-9642-4bad-b795-b225cd0fe633)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e8e25a1e-a1d5-446c-8032-11ecf8f1198f)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1a8b3530-94f2-48ac-aa79-2a39e2a52f20)
