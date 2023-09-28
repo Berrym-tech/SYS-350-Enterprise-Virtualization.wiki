@@ -51,7 +51,7 @@ Next, you want to login to your vcenter as shown as below:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/157331da-ad91-429f-82ce-ed2d25f1d633)
 
-From here you need to click on your ESXi host and click deploy OVF Template as shown as below:
+From here you need to click on your ESXi host and click deploy OVF Template as shown as below: (Repeat steps for nested2 & nested3)
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f320ec23-527f-4406-8fc3-c5030ec0e60a)
 
