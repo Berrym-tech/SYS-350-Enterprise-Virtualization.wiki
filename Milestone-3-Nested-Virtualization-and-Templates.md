@@ -82,5 +82,25 @@ Lastly, Repeat the steps above for the last 2 nested templates nested2 and neste
 
 ## Adding nested1,2,3 to your sys350 datacenter
 
+First off you need to get back into your vSphere GUI and navigate you your Networking tab as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b796ca72-0fda-4d8a-a7f7-2e998a06b1f2)
+
+From here you need to got from the networking tab to 350-Internal --> Edit Settings --> Security once here you need to switch both Promiscuous mode and Forged transmits from Inherit from vSwitch to Accept. As shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b40ffde0-6989-46df-890a-886b8d149c64)
+
+Once this is done you need to add the 3 nested vm's as Hosts on the cluster as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d387eb2d-12b4-4a48-8b9b-c394772f5fab)
+
+Then you need to follow the promt that is set up as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/14ca02e9-8ba0-420d-958a-6210bc52d192)
+
+After the promt is complete and you have repeaded the steps for all 3 nested templates it should look similar to the photo below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6f951685-e7af-481a-b20f-c10f891512fc)
+
 
 
