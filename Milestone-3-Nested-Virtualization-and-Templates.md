@@ -51,4 +51,36 @@ Next, you want to login to your vcenter as shown as below:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/157331da-ad91-429f-82ce-ed2d25f1d633)
 
+From here you need to click on your ESXi host and click deploy OVF Template as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f320ec23-527f-4406-8fc3-c5030ec0e60a)
+
+From here follow the Deploy OVF Template wizard:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b0d60d73-83b9-4fa1-8841-d4a97dbb994a)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4356e9b1-5033-45a7-877b-729e5a8d71b4)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f240e7d5-56be-4683-9014-899a93bc91c9)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/01bbd2ef-d6d1-44e7-91c2-0410bb1183e9)
+
+You must check that you agree to all the licenses as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b69686d9-e724-43ba-af38-91c3f402487b)
+
+When selecting the storage make sure it is on Datastore2 and that it has been set to thin provisioned instead of thick provisioned as shown as below
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a79a4c98-772f-44b3-b2a7-9664d3394819)
+
+Next set the network to 350-Internal:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a9ab3d01-5d7d-47a1-ae10-e852e2081d90)
+
+Configure your OVA Template with all of your data as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/dcb10e84-fb12-4265-8429-480a60b21d22)
+
+Lastly, Repeat the steps above for the last 2 nested templates nested2 and nested3
+
+## Adding nested1,2,3 to your sys350 datacenter
+
+
 
