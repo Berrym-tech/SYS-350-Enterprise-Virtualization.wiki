@@ -6,6 +6,10 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6f951685-e7af-481a-b20f-c10f891512fc)
+
+Deliverable 3:
+
 
 
 # DNS Entries for AD350
@@ -102,5 +106,5 @@ After the promt is complete and you have repeaded the steps for all 3 nested tem
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6f951685-e7af-481a-b20f-c10f891512fc)
 
-
+# Templates (convert VM to Template- then Clone)
 
