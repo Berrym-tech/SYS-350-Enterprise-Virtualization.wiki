@@ -45,6 +45,7 @@ Once here you need to run the commands
 This installs the pyvmomi package & vscode which will allow us to use vscode and pyvmomi for this lab.
 
 Next I needed to clone my Sys-350 git repository and I did this by running the command on my MGMT01 terminal
+ (I used this link for help https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
 * git clone https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization.git
 
