@@ -123,4 +123,4 @@ Once this is done, create an Ubuntu VM using an Iso that is from 192.168.7.240/i
 
 After doing this you need to create a specification for ubuntu and Rocky as seen below:
 
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/efbf1ae3-2d09-4247-bc0f-2e37e765d232)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7963dcd5-a558-4aec-b02e-4a04de597efb)
