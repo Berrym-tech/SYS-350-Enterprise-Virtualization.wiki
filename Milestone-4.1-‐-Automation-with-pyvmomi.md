@@ -38,5 +38,20 @@ Once here you need to run the commands
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b2616d6e-ee97-4fb8-8d2d-8aa3a4d6e78c)
 
+* sudo apt install git
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/31025efd-807c-4f7a-8244-89154bc5e003)
+
 This installs the pyvmomi package & vscode which will allow us to use vscode and pyvmomi for this lab.
+
+Next I needed to clone my Sys-350 git repository and I did this by running the command on my MGMT01 terminal
+
+* git clone https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization.git
+
+This command clones the repository for me and adds a folder into my MGMT01 VM to which I can connect to via my Visual Studio Code as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/156ae23b-6665-487c-8a93-d309a212c448)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c398e8b0-7a57-4f12-a5a8-f10b9483e1a1)
+
+Now that this is done I can start to run the commands needed for this lab.
 
