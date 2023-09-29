@@ -5,6 +5,11 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/285ff404-6de7-4e6f-bfe0-a9237329e1a0)
+
+Deliverable 3:
+
+
 
 
 ## Pyvmomi Installation
@@ -59,5 +64,18 @@ This command clones the repository for me and adds a folder into my MGMT01 VM to
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/156ae23b-6665-487c-8a93-d309a212c448)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c398e8b0-7a57-4f12-a5a8-f10b9483e1a1)
 
-Now that this is done I can start to run the commands needed for this lab.
+Now that this is done I opened up a terminal in my Visual Studio Code software and ran the command python3 as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/19f236b9-1bc7-4444-8c87-a470eaa3bba9)
+
+From here I ran a few commands to start to learn how to search for everything the commands are listed below:
+
+* import getpass
+* passw = getpass.getpass()
+* from pyVim.connect import SmartConnect
+* import ssl
+* s=ssl.SSLContext(ssl.PROTOCOL_TLSv1_2)
+* s.verify_mode=ssl.CERT_NONE
+* si= SmartConnect(host="vcenter.maxwell.local", user="maxwell@maxwell.local", pwd=passw, sslContext=s)
+* aboutInfo=si.content.about
 
