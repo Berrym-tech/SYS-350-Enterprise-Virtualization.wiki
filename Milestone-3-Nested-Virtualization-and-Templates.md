@@ -10,6 +10,12 @@ Deliverable 2:
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8bf88134-3fb2-40a0-9e49-08162f1bee63)
+
+Deliverable 4:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e0bedfa9-f652-4e65-a2df-ae1989288070)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7963dcd5-a558-4aec-b02e-4a04de597efb)
 
 
 # DNS Entries for AD350
@@ -98,11 +104,11 @@ Once this is done you need to add the 3 nested vm's as Hosts on the cluster as s
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d387eb2d-12b4-4a48-8b9b-c394772f5fab)
 
-Then you need to follow the promt that is set up as shown as below:
+Then you need to follow the prompt that is set up as shown as below:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/14ca02e9-8ba0-420d-958a-6210bc52d192)
 
-After the promt is complete and you have repeaded the steps for all 3 nested templates it should look similar to the photo below:
+After the prompt is complete and you have repeated the steps for all 3 nested templates it should look similar to the photo below:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6f951685-e7af-481a-b20f-c10f891512fc)
 
@@ -112,5 +118,9 @@ Configure a DHCP server and add a pool to it with a scope of 50 IP's as shown as
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/dd40e9a2-4f97-4b74-9660-1c643228fc79)
 
-Once this is done, create an Ubuntu VM using an Iso that is from 192.168.7.240/isos.
+Once this is done, create an Ubuntu VM using an Iso that is from 192.168.7.240/isos. After the ISO's have been downloaded you need to create a Rocky VM and an Ubuntu VM and then turn them into Templates. As shown as below:
 
+
+After doing this you need to create a specification for ubuntu and Rocky as seen below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/efbf1ae3-2d09-4247-bc0f-2e37e765d232)
