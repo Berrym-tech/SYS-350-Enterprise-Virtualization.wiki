@@ -78,4 +78,7 @@ From here I ran a few commands to start to learn how to search for everything th
 * s.verify_mode=ssl.CERT_NONE
 * si= SmartConnect(host="vcenter.maxwell.local", user="maxwell@maxwell.local", pwd=passw, sslContext=s)
 * aboutInfo=si.content.about
+* print(aboutInfo)
+* print(aboutInfo.fullname)
 
+# Python Program
