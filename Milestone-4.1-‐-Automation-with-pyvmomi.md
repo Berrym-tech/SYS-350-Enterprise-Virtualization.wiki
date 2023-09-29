@@ -1,6 +1,11 @@
 # Deliverables
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0333e782-b54f-4262-a736-9a7251f60332)
+
+Deliverable 2:
+
+
 
 ## Pyvmomi Installation
 First you need to navigate to your management VM's terminal (MGMT01) as shown as below:
