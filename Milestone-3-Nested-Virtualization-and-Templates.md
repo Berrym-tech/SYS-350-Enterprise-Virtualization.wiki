@@ -108,3 +108,9 @@ After the promt is complete and you have repeaded the steps for all 3 nested tem
 
 # Templates (convert VM to Template- then Clone)
 
+Configure a DHCP server and add a pool to it with a scope of 50 IP's as shown as below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/dd40e9a2-4f97-4b74-9660-1c643228fc79)
+
+Once this is done, create an Ubuntu VM using an Iso that is from 192.168.7.240/isos.
+
