@@ -1,7 +1,11 @@
 # Deliverables:
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d5dd755c-0ca0-482a-adbd-6d59e73f4b03)
+
 Deliverable 2:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/48e59d9c-cc04-475f-92ce-e0e7b366c1b6)
 
 Deliverable 3:
 
@@ -34,6 +38,21 @@ From here follow the prompts given to you to make a new Datastore:
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4380f1e3-0f21-434d-b40a-0b9911d7f3e5)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5e86b384-94fb-4483-b9a6-aa732e781a50)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b44507c5-f1fd-4079-aef3-7b0291a1850a)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/95e5a680-8d1b-44d6-843f-024d4de89aad)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0b5adad1-8057-4e35-a9da-fb6b86495a6c)
+
+Now that you have successfully made a new Datastore, you need to go to the command line or on you desktop and create a new SuperX.txt file
+
+Here is the command line terminal for making the file:
+
+* cd Desktop
+* touch Super2.txt
+
+Once the file has been made, navigate back to your file share and click on the upload files portion
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7701a6a2-e1bf-4d32-8157-61d4f88a2121)
+
+From here find your saved SuperX.txt file and upload it to the FileShare.
 
 
 # Reflection:
