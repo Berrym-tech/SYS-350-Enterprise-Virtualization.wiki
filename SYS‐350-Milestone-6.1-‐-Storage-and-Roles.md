@@ -25,6 +25,8 @@ Deliverable 5:
 
 Deliverable 6:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9f2d1c51-9929-48d0-9443-24def0e503a6)
+
 # Steps:
 The first step you have to do in order to add a new datastore is login to the ESXI vSphere login and navigate to your management VM as shown as below:
 
@@ -133,4 +135,10 @@ Now that this is done, save it and go into the Shared-VM's folder and amend the 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/022b3abf-02e5-43ee-a9cb-1404b0b2e16b)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3666692f-65d0-489e-b8d1-e24803279f67)
 
+Lastly, Login to vcenter using Charlies credentials and show that the power on and off function is disabled
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9f2d1c51-9929-48d0-9443-24def0e503a6)
+
 # Reflection:
+This lab gave me minimal problems and the only error that I ran into while doing this lab was creating the second datastore and I believe the problem was with the IP that I was using. Once this problem was sorted, I was able to finish the lab in no time.
+
