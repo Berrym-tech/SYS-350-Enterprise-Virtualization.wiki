@@ -75,6 +75,8 @@ It should look similar to the photo below:
 
 After you have made this second datastore, we needed to deploy a new Rocky VM off of our template and use the new datastore we just created (Super2-NFS-VMs). It should look similar to the photo below:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/00106b60-3d27-41de-aed2-57cbeb45597b)
 
+After this is done you need to create 3 new folders in vcenter for Alice, Bob, Charlie
 
 # Reflection:
