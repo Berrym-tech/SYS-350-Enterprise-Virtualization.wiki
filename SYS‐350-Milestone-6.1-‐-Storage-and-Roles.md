@@ -52,7 +52,19 @@ Once the file has been made, navigate back to your file share and click on the u
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7701a6a2-e1bf-4d32-8157-61d4f88a2121)
 
-From here find your saved SuperX.txt file and upload it to the FileShare. Once this is done Add a second NFS Datastore 
+From here find your saved SuperX.txt file and upload it to the FileShare. Once this is done Add a second NFS Datastore using the same way as before but name it SuperX-NFS-VMs and change the following things
+
+* Type = NFS
+* NFS version = NFS 4.1
+* Name = Super2-NFS-VMs
+* Folder = /mnt/student_vms
+* Server = 192.168.7.240
+* Kerberos Authentication = Don't use Kerberos Authentication 
+* Hosts Accessibility = Super2.maxwell.local
+
+It should look similar to the photo below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bea72687-8160-4a9d-b4f7-f247a3963204)
 
 
 # Reflection:
