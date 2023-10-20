@@ -13,9 +13,10 @@ Deliverable 3:
 
 Deliverable 3.5:
 
-
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/00106b60-3d27-41de-aed2-57cbeb45597b)
 
 Deliverable 4:
+
 
 Deliverable 5:
 
@@ -70,7 +71,10 @@ From here find your saved SuperX.txt file and upload it to the FileShare. Once t
 
 It should look similar to the photo below:
 
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bea72687-8160-4a9d-b4f7-f247a3963204)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/52b2ca69-8786-4ada-aee3-e873b4468d51)
+
+After you have made this second datastore, we needed to deploy a new Rocky VM off of our template and use the new datastore we just created (Super2-NFS-VMs). It should look similar to the photo below:
+
 
 
 # Reflection:
