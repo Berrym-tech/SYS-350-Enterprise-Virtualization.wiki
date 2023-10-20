@@ -52,7 +52,7 @@ Once the file has been made, navigate back to your file share and click on the u
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7701a6a2-e1bf-4d32-8157-61d4f88a2121)
 
-From here find your saved SuperX.txt file and upload it to the FileShare.
+From here find your saved SuperX.txt file and upload it to the FileShare. Once this is done Add a second NFS Datastore 
 
 
 # Reflection:
