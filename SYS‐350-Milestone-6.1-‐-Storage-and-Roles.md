@@ -17,8 +17,11 @@ Deliverable 3.5:
 
 Deliverable 4:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/963e7f7c-4112-4d5b-9c02-2e7ea356f691)
 
 Deliverable 5:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f50f1838-b26b-486f-b22f-b5e88f2ee6ce)
 
 Deliverable 6:
 
@@ -77,6 +80,57 @@ After you have made this second datastore, we needed to deploy a new Rocky VM of
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/00106b60-3d27-41de-aed2-57cbeb45597b)
 
-After this is done you need to create 3 new folders in vcenter for Alice, Bob, Charlie
+After this is done you need to create 3 new folders in vcenter for Alice, Bob, Charlie:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f400ad52-7aaf-4d27-bc62-7bf0f751e812)
+
+After this is done, do into your AD and add 3 AD users (Alice, Bob, Charlie):
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/fccc4fb3-5294-443a-b115-5cd138f1a541)
+
+Now that you have 3 AD users created, create 2 AD user groups and name them Sys350-Power-User (Alice) and Sys350-Restricted-User (Bob, Charlie)
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/184c670c-4098-45c0-bcf3-b168266cd5be)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/924b8aa4-cccc-4935-bbc0-cdc547834384)
+
+Once these users have been added to the user groups, login to vcenter using the account (Bob) that you created. You should see something similar to the photo below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3da4f661-5204-48cd-ac1b-0cad3b420af1)
+
+Next you need to login to your main Vcenter account and make these changes to the Alice folder:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8af29264-6566-4c03-b108-f4df02c01659)
+
+Once these changes have been complete you need to move any VM into the Alice folder then login to Vcenter using Alice's credentials:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/98190562-040e-48fc-a62a-7fad2df42c2b)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d0b7f908-0167-4b12-986b-0f479d2c06d3)
+
+Create a Shared-VMs folder under the rbac folder with the other user folders. Once this has been created, Move a vm into that folder and change the permissions to that folder to look like the photo below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/749fd994-e24e-4576-a19a-7aa7de6a7af3)
+
+Now that this has been completed, Login to vcenter using Bob's credentials and take a snapshot:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0ced5b37-88cd-4a3a-980a-49085ad49d5e)
+
+You can't take a snapshot while with Alice and your normal Admin user you can take snapshots. Now we need to limit the permissions for the Virtual Machine console user role. First we want to clone this role before we change it. To do this you need to go into vcenter and locate the Administrator tab on the left side and navigate to roles:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8bc4380c-08d7-4713-a000-b99ec55cf304)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/629622d4-0841-4be4-b564-70cea1fd2d3b)
+
+When cloning Virtual Machine console user, rename it to Virtual Machine console no power user
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/175bcce0-dcfb-4e50-b120-776bc2c6c540)
+
+After you have successfully made this cloned role, go back in and edit the new roles and uncheck power on and power off under virtual machine settings under this role:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3eed796e-22aa-439c-b4ce-d34e5b262565)
+
+Now that this is done, save it and go into the Shared-VM's folder and amend the old Sys350-Restricted-User permission and change the Virtual Machine console user role to the new role you just created:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/681f0af9-3c6e-42be-9551-3f62bae70f0f)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/022b3abf-02e5-43ee-a9cb-1404b0b2e16b)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3666692f-65d0-489e-b8d1-e24803279f67)
 
 # Reflection:
