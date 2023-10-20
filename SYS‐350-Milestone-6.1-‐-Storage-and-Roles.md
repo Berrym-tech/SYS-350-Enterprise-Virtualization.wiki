@@ -9,6 +9,12 @@ Deliverable 2:
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d2b7e2a2-1221-4044-868e-cdc66d6c859d)
+
+Deliverable 3.5:
+
+
+
 Deliverable 4:
 
 Deliverable 5:
@@ -58,7 +64,7 @@ From here find your saved SuperX.txt file and upload it to the FileShare. Once t
 * NFS version = NFS 4.1
 * Name = Super2-NFS-VMs
 * Folder = /mnt/student_vms
-* Server = 192.168.7.240
+* Server = 192.168.7.241
 * Kerberos Authentication = Don't use Kerberos Authentication 
 * Hosts Accessibility = Super2.maxwell.local
 
