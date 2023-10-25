@@ -37,6 +37,89 @@ After this is done, go into your PFsense Firewall VM and enter 1 to assign Inter
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/722e5f52-3670-4f91-a7d1-dc0cde4d1ed6)
 
-I set these interfaced by selecting 2 in the 'Enter and option:' field and then followed the prompt and set up those IP's shown above as the networks.
+I set these interfaced by selecting 2 in the 'Enter and option:' field and then followed the prompt and set up those IP's shown above as the networks. After this is complete, navigate to 10.0.17.2 and login using your credentials:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a1360c23-836f-43be-86d2-82fe5011fccd)
+
+From here change OPT1's name to DMZ and OPT2's name to MGMT. You can do this by scrolling down and 
+clicking the OPT1 Interface at the bottom. Once inside it should look similar to this:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/433a3e20-7e84-47f3-8b0f-978b3df0dc83)
+
+Here is where you need to change the description from OPT1 to DMZ and scroll down and hit save at the bottom. Repeat those steps for OPT2 -- MGMT. At the end your Interfaces should look like this:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3ebf43e5-d764-4e69-a262-430e43871927)
+
+## Creating a New VM using Templates
+
+### Web01 & Web02 VM Creation
+Now that your interfaces have been configured, go to Vcenter and log in. From here, navigate to your templates and deploy a new rocky VM called Web01-Maxwell
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8598f81c-bf20-4e77-aee5-27b30545c628)
+
+After you have gotten to the selecting the location and name for the VM, name it Web01-Maxwell
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8c461853-87c5-4755-b4b2-34bd1645404d)
+
+After this is done, add it to your ESXI host (super2.maxwell.local)
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a4245f18-55a5-4228-9986-8e8d42fbb532)
+
+Add this new VM to Datastore2-Super2
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/66b63543-4521-4851-b88d-f0afe0918474)
+
+Check off the box that says "Power on virtual machine after creation"
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/86d1cc75-6706-4012-adf7-53d52ba01034)
+
+And complete your new VM
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3b0c979d-1c7c-46dc-97e0-e3b9ed3aa46e)
+
+Repeat all the steps for Web01-Maxwell and do it for Web02-Maxwell
+
+### Web01 & Web02 Configuration
+
+After both of the VM's have been successfully created, you need to switch their network adapters to the DMZ network. You can do this by editing the settings of the VM:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0040a063-f188-4cce-ba58-a00db4a895f4)
+
+After selecting browse choose the DMZ network:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e88aa797-3abb-49f7-9a1c-f1b90f19aa67)
+
+After this is done hit OK in the bottom right and apply those settings.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c7c44555-de09-4277-87c2-0a3297ed18c9)
+
+After both VM's are on the correct network, Login to your new Web servers with the Username and Password you had set prior to making the templates:
+
+* Username: Root
+* Password: B@seb@ll2o2o!
+
+Once logged in run the command:
+
+* nmtui
+
+From here click on Edit a connection:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/42246f94-80b3-4f25-a9ce-9eef9064c764)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9257502c-aeb0-4cf6-8970-b161aeb24a86)
+
+Then you will need to switch the IPv4 Configuration from Automatic to Manual:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1ca73730-9d41-4a98-ae10-1fdf90fb8846)
+
+Then add the changes shown below to the Manual Connection
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/60f5c266-f14d-4f88-b690-369c23700e87)
+
+Do the same for Web02-Maxwell and the output for that should look similar to the photo below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/aa433b99-3826-443b-8645-41dc7add05f4)
+
+
+
 # Reflection:
 
