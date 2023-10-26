@@ -143,5 +143,23 @@ While Backup01 is waiting to come online, create Monitor01 using the documentati
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/06cd4053-af77-4cc9-aa49-2a1a34d9e820)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/ba007088-e429-4635-8cdb-664a0756e1a1)
 
+Now that you have successfully made both of the new Ubuntu VM's move on to the configuration for both of those VM's
+
+### Backup01 & Monitor01 Configurations
+
+Login to Backup01-Maxwell using the credentials shown below:
+
+* Username: deployer
+* Password: B@seb@ll2o2o!
+
+Once logged in
+
+
+
+
+
+
+
+
 # Reflection:
 
