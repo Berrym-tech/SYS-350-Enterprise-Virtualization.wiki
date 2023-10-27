@@ -273,7 +273,27 @@ Once in the users group, right click on the white space and add a new group:
 Create the groups shown below:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3c3a3673-c118-45b8-b57d-7d625b5d93b9)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e0a996d2-2758-4cd5-a3d0-3d51583a3723)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/f6b5e286-7112-469a-abcc-5025e9a66562)
+
+Then we need to add 2 users to each of these groups. I added Alice and Bob to webdev and Bob and Charlie to sysadmin. You can add a user to a group by selecting the user, going to member of and click add.. from here search up the group you want to add them to, and when you are done click apply.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a64c19b9-daf2-48ba-a671-6be138b0e865)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0f2585f7-85ac-47fd-af13-0a8d03409e64)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/063ddc46-dc1e-4379-ad07-ddf12e8aa5a4)
+
+Now that you have added these users to the groups, configure the roles in vcenter so that webdev group can only access web01 and web02 and sysadmin group can only access web01, web02, backup01, and monitor01. The configurations can be shown below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2c61ffe4-3d2f-42f6-9faf-62a1733aba70)
+
+Configure the sysadmin group for the Servers Folder and Configure the webdev group for Web01 and Web02.
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5db0ece4-aebd-4355-9604-06bd1a5bb9da)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2871d43e-6568-4a9d-8f36-f52adb6dfd13)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a32395e3-8d53-4961-b3e6-f0de756a1081)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1d135dd7-d6b6-4cb2-bd03-a913cc1d2d72)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a96659b6-aba7-4f62-a643-c018fc71a63b)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a9457ffa-2a87-4aa6-a75a-d804c34eab55)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/caba2569-1a87-4437-9e88-ff705f7bf24c)
+
 
 
 
