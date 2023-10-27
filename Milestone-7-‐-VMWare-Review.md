@@ -154,6 +154,19 @@ Once these 2 VM's have been created, move on to the configurations portion.
 
 ### Backup01 & Monitor01 Configurations
 
+To configure Backup01-Maxwell and Monitor01-Maxwell with IP's we had to use Netplan. To do this I used the commands
+
+* sudo -i
+* cd /etc/netplan
+* nano 00-installer-config.yaml
+
+Once inside the file, I made the changes below for Backup01-Maxwell
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5275aac3-964f-4978-aa0f-f3546539be65)
+
+Below are the changes made to Monitor01-Maxwell
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9b6a1184-c6c5-4f54-98c1-a96a6d200c5c)
 
 # Reflection:
 
