@@ -1,5 +1,21 @@
 Deliverables:
+Deliverable 1: 
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b3812b48-a3b2-4844-b03b-af04f8002db2)
+
+Deliverable 2:
+
 
 Steps:
+
+https://www.wikihow.com/Install-Google-Chrome-Using-Terminal-on-Linux
+https://scode.github.io/docs/software/chrome_remote_desktop_ubuntu.html
+Pin is - 000000
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d02a5694-0535-4c27-9d05-1add02da5423)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4c6d2d42-cc35-4c32-af4a-82028c3f3d63)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3f63e8e1-bedc-4b5c-a04f-2e7edc40db6d)
+
+Task #5
 
 Reflection:
