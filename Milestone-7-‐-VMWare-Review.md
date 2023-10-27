@@ -129,6 +129,31 @@ For this step, Navigate to your Ubuntu Template and click New VM from this Templ
 
 Once this is done follow the documentation below for the configurations:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4dc9efe5-b053-47d0-af76-a6f47be0d34d)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d1800c61-f9e9-4d49-8ff8-061cc3212020)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/50c71aea-f234-4263-8dfa-30454234551c)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/810d67fc-4cae-41db-8cbd-9a4985f2dc82)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/dc68e5bd-660b-4a35-95e6-39174def8d6f)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/55fed874-cef6-40e9-87d7-2dcd14de9987)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8ca10976-3590-4d5b-a26e-0c40f66403be)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6826d65c-53e1-49a6-bae3-6341ac6036f3)
+
+While Backup01-Maxwell is finishing cloning, follow the configurations below for Monitor01-Maxwell.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d44f4e84-c361-4d28-b8c4-85a4a5ddd73b)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d900ffc1-21f7-42d9-83e8-6390067e6cd9)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/df60186a-194e-401a-9869-1d04454ef624)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6320a9f1-4293-47d3-9853-1ddfa2101c6e)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/54cdca49-fdc7-41bc-858c-c3b0a0fddc76)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a978a7e2-9b73-4ba9-b7ea-827c06bf0dad)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c1e30b24-d5cc-445d-abf5-55da379551b2)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/684cffa0-2572-42c2-b0f2-aac38f6e2829)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b58993dc-10e3-46ed-b1c6-e66107e8343a)
+
+Once these 2 VM's have been created, move on to the configurations portion.
+
+### Backup01 & Monitor01 Configurations
+
 
 # Reflection:
 
