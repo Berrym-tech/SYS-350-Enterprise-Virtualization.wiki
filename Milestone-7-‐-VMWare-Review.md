@@ -168,5 +168,65 @@ Below are the changes made to Monitor01-Maxwell
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9b6a1184-c6c5-4f54-98c1-a96a6d200c5c)
 
+Once all IP's have been set, you need to configure some pfsense firewall rules
+
+### PFSense Firewall Rules
+
+First step is to login to your pfsense firewall
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/71add419-2f93-4f72-832c-5394b5fa9e18)
+
+After you have logged in, navigate the top bar to Firewall and down to rules:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e8da673e-9f2e-4568-aac6-4eca9f28c42e)
+
+Once here choose your MGMT tab:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c727263f-60cf-46e0-a2cd-145caf097e8b)
+
+Then you want to click this Add button in the bottom right of your screen:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c2f44909-b154-4b10-9a23-74eac4327868)
+
+Then make the following changes to the Rule:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1d65bfb5-8490-4d27-89af-67daafb1a078)
+
+Once the changes have been made save them and navigate to the DMZ tab next to the MGMT tab:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/94f133f8-5f57-4047-9d7f-1d4aedfd944b)
+
+Once here add another rule using the same add button in the bottom right as before:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/470a00b1-7fa0-4560-8be6-0f8a0eae57cb)
+
+Make the following changes to this rule:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a0401da7-497a-462a-bf8e-cca475b00048)
+
+Once these changes have been made save them and then hit apply changes at the top of your screen:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5d5a7455-bc43-40d5-95e3-1e608699f0e5)
+
+Now we need to add a new rule to the DMZ, click the same up arrow add button again and make the following changes:|
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/dc6f4e12-3a07-4975-86b6-ead9c981a644)
+
+Once this is done, do it again but instead of Lan change it to MGMT:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bc1d7642-d26c-4d7d-b0cf-cd3b456cdbf3)
+
+Hit apply again once these rules have been saved.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5795ff7f-e9b2-4329-8cc0-11fdad8cd7ee)
+
+Once this has been saved, your networks should now be able to ping google but MGMT and LAN should not be able to be pinged when you are on DMZ.
+
+
+
+
+
+
+
 # Reflection:
 
