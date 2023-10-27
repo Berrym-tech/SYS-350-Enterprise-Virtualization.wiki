@@ -129,37 +129,6 @@ For this step, Navigate to your Ubuntu Template and click New VM from this Templ
 
 Once this is done follow the documentation below for the configurations:
 
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/36a220cb-bedc-4388-83d5-41791b74da89)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7f5a0966-5655-4af5-9dc8-b085a5c550cd)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7b2c98c6-da14-4d5e-9b7b-b42977ecf687)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/6b287b9b-6fde-4f9f-91b4-0dbb08a080f3)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0ad9f63e-d7f8-4ad8-a1f4-d2f69a3e2012)
-
-While Backup01 is waiting to come online, create Monitor01 using the documentation shown below:
-
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/25d30f15-67ec-4630-a57d-59297c0d6186)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/515bb751-c4ba-42fb-8e84-d051f0f30041)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2fc7fd80-fd72-4d51-b5b8-2c0fc82c07c9)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/06cd4053-af77-4cc9-aa49-2a1a34d9e820)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/ba007088-e429-4635-8cdb-664a0756e1a1)
-
-Now that you have successfully made both of the new Ubuntu VM's move on to the configuration for both of those VM's
-
-### Backup01 & Monitor01 Configurations
-
-Login to Backup01-Maxwell using the credentials shown below:
-
-* Username: deployer
-* Password: B@seb@ll2o2o!
-
-Once logged in
-
-
-
-
-
-
-
 
 # Reflection:
 
