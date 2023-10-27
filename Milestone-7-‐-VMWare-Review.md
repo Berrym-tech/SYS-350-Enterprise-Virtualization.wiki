@@ -2,6 +2,24 @@
 
 Video Link: 
 
+### Commands for Video
+
+Web01 & Web02 commands
+
+* ip a
+* ping google.com -c1
+* ping 10.0.17.2 -c1
+* 192.168.9.2 -c1
+
+Backup01 & Monitor01 commands
+
+* ip a
+* ping google.com -c1
+* curl 192.168.9.2
+* curl 192.168.9.3
+
+User Alice View and User Charlie View
+
 # Steps:
 The first steps in this lab are to create 2 new vSwitches on your ESXI Host Client. You can do that by logging into your ESXI, go to Networking and switch to the Virtual Switches tab as shown as below:
 
