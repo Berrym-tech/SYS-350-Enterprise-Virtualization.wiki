@@ -222,9 +222,58 @@ Hit apply again once these rules have been saved.
 
 Once this has been saved, your networks should now be able to ping google but MGMT and LAN should not be able to be pinged when you are on DMZ.
 
+### Web01 & Web02 Nginx
 
+To start off login to your Web01 and Web02 and then run the following commands
 
+* sudo -i
+* dnf update -y
+* dnf install nginx -y
 
+For Web01-Maxwell run
+
+* echo "Web01-Maxwell" | sudo tee /usr/share/nginx/html/index.html
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/080265ae-285f-4a6c-a1f7-f6dca3974c68)
+
+For Web02-Maxwell run
+
+* echo "Web02-Maxwell" | sudo tee /usr/share/nginx/html/index.html
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7f0d8f15-db3e-4e86-8ad8-a6bbf73f9dad)
+
+Now we need to allow the service through our firewall. Run the following commands on both Web01 and Web02:
+
+* firewall-cmd --permanent --add-service=http --add-service=https
+* firewall-cmd --reload
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c449e389-198b-4e81-8a84-09b9f72d38fe)
+
+Once this is done run the command below on both Web01 and Web02:
+
+* Systemctl start nginx 
+
+Once this is done go back to the MGMT01 VM and navigate to your Web01 and Web02 IP's
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7b085c4f-b85b-4f54-8bbb-7971d8d26b1e)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7b830651-5b0f-4756-97c8-d80f88413d5a)
+
+The last thing we need to configure after this is AD groups
+
+### AD Groups
+
+To start off you need to login to your AD vm. Once logged in search Active Directory Users and Computers in the bottom left search bar and go to it.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a1d35368-b21c-4098-8f78-2e9917dc70cc)
+
+Once in the users group, right click on the white space and add a new group:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/51e5adfb-d754-4478-9aa8-06d8f4651c97)
+
+Create the groups shown below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3c3a3673-c118-45b8-b57d-7d625b5d93b9)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e0a996d2-2758-4cd5-a3d0-3d51583a3723)
 
 
 
