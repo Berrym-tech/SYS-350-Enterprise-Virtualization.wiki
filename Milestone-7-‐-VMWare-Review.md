@@ -294,8 +294,7 @@ Configure the sysadmin group for the Servers Folder and Configure the webdev gro
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a9457ffa-2a87-4aa6-a75a-d804c34eab55)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/caba2569-1a87-4437-9e88-ff705f7bf24c)
 
-
-
-
+Now the lab is complete.
 # Reflection:
 
+This was not a very hard lab to complete but it was very time consuming and had a lot of configurations that needed to be made.
