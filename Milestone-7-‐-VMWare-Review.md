@@ -9,7 +9,7 @@ Web01 & Web02 commands
 * ip a
 * ping google.com -c1
 * ping 10.0.17.2 -c1
-* 192.168.9.2 -c1
+* 192.168.9.1 -c1
 
 Backup01 & Monitor01 commands
 
