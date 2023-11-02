@@ -36,3 +36,4 @@ Pin is - 000000
 
 
 Reflection:
+This lab was very straight forward and easy. The most difficulty I had was with installing Chrome Remote Desktop and getting everything with that set up.
