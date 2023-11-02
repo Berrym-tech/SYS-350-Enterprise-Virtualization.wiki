@@ -24,6 +24,14 @@ Password: YHo3F2y8Lj07LSFbvZa0rXWsZtGqxs3M
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4da1ea50-330f-41e3-94ed-bbeea9e7edcd)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/af80ed9b-2a64-4ae2-bb35-3252ef0f7336)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8becfe0a-7594-4180-9553-b1de05d07278)
+
+SSH VM: 10.20.20.114
+SSH Username: cirros
+SSH Password: gocubsgo
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0629787e-31d8-410d-8fc7-84eff37e24cd)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/23cf6039-7dca-4346-8f63-cdc18f810938)
 
 
 Reflection:
