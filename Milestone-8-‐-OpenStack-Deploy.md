@@ -5,6 +5,7 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2422296f-6bb4-4e54-b4c8-038ad9df2870)
 
 Steps:
 
@@ -31,7 +32,7 @@ Pin is - 000000
 * SSH Password: gocubsgo
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0629787e-31d8-410d-8fc7-84eff37e24cd)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/23cf6039-7dca-4346-8f63-cdc18f810938)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/17bfe3e1-acdb-4ec7-b5e0-d77b57a481c8)
 
 
 Reflection:
