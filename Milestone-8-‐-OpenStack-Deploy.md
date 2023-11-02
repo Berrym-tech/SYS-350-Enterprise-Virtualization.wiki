@@ -22,6 +22,8 @@ Pin is - 000000
 Username: admin
 Password: YHo3F2y8Lj07LSFbvZa0rXWsZtGqxs3M
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4da1ea50-330f-41e3-94ed-bbeea9e7edcd)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/af80ed9b-2a64-4ae2-bb35-3252ef0f7336)
 
 
 Reflection:
