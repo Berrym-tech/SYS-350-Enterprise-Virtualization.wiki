@@ -97,6 +97,26 @@ The Admin menu on the left is grouped into five sections:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/850f2325-6546-48da-b329-e3e67f0da28e)
 
+**Navigate Through Identity Menu**
+
+The Identity menu on the left is grouped into six sections:
+
+* Domains provides acces to domains.
+
+* Projects provides access to project accounts.
+
+* Users provides access to user accounts.
+
+* Groups provides access to user groups.
+
+* Roles provides access to user roles.
+
+* Application Credentials provides access to application credentials.
+
+Roles Example:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/763e4ba9-dab2-4944-bb22-1cb48d594415)
+
 ### Tutorial 5: Templates
 
 ### Tutorial 6: Identities
