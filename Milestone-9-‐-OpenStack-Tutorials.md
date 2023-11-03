@@ -2,9 +2,10 @@
 
 ### Tutorial 3: Services
 
-"OpenStack uses a modular architecture. It consists of multiple services that run in isolation and perform basic functions, such as mage catalogue maintenance, instance provisioning, etc." - [https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#2-list-openstack-services]
+"OpenStack uses a modular architecture. It consists of multiple services that run in isolation and perform basic functions, such as mage catalogue maintenance, instance provisioning, etc." - [Ubuntu](https://ubuntu.com/tutorials/learn-about-openstack-services-and-their-functions#2-list-openstack-services)
 
 **OpenStack Services**
+
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/0b97a280-7204-4ab9-8ef8-0dfb4199ca0b)
 
 Each service exposes three endpoints:
