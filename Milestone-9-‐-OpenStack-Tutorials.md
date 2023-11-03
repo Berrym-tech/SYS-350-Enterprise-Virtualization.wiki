@@ -48,6 +48,40 @@ Hypervisor List:
 
 ### Tutorial 4: Dashboard
 
+**Locate Themes**
+
+Default Theme:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/8a774e7b-45d2-4849-b117-d061fa2f669b)
+
+**Add New Admin User**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/3c2afc2e-8370-4a1e-a59c-2989f06a6d3f)
+
+Go to settings:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/ca35491e-5ecf-45a9-9946-c4011b03b648)
+
+Use the dropdown on the left side for Identity and go to Users:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/766b3315-c880-46c9-af5c-31ed5e63eb88)
+
+Next click Create User and follow the documentation below:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/d7722046-2fd5-419b-8b4e-1afeff6310ad)
+
+**Navigate Through Project Menu**
+
+Navigate back to the Compute Overview:
+Make sure you have the admin project Selected:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/5703f977-8b30-44b1-91d2-465658c4f5c4)
+
+View the Images
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/491a0209-a22b-441d-943c-8a0161ddab9f)
+
+
 ### Tutorial 5: Templates
 
 ### Tutorial 6: Identities
