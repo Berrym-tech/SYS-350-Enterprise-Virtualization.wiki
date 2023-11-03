@@ -81,6 +81,21 @@ View the Images
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/491a0209-a22b-441d-943c-8a0161ddab9f)
 
+**Naviagte Through Admin Menu**
+
+The Admin menu on the left is grouped into five sections:
+
+* Overview displays usage metrics across all projects.
+
+* Compute provides access to global compute resources, such as hypervisors.
+
+* Network provides access to global network resources, such as RBAC policies.
+
+* System provides access to various system information.
+
+* Optimization currently not used
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/850f2325-6546-48da-b329-e3e67f0da28e)
 
 ### Tutorial 5: Templates
 
