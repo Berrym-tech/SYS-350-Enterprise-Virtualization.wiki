@@ -198,6 +198,10 @@ Manage Floating IP
 
 ### Tutorial 9: Instance
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/fe94cdab-fef8-4fd1-84d9-74fc81afca67)
+
+Rest of Details in Video Submission 
+
 # Reflection:
 
 
