@@ -119,6 +119,17 @@ Roles Example:
 
 ### Tutorial 5: Templates
 
+**Managing Images**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/dc07155a-36a2-4888-a966-0eafcc391f93)
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/ac428a67-64b9-4440-bab8-1ae5c29cef9c)
+
+
+**Flavors**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/58718fe4-aa2b-427b-85bb-c46a6e75a5ec)
+
 ### Tutorial 6: Identities
 
 ### Tutorial 7: Multi-tenancy
