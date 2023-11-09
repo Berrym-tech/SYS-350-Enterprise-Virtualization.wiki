@@ -132,9 +132,69 @@ Roles Example:
 
 ### Tutorial 6: Identities
 
+**Domain**
+
+In order to put description in you cannot use spaces between the words
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/207a2dc5-bf85-4db5-b7ae-48666af7f161)
+
+Cannot log into the newly made account and Domain because the domain is not available during login. Told to skip over this portion until they find a fi
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/afe3ba63-46c1-4f65-a4af-391d9a12374e)
+
+**Roles**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/2c8f6189-415d-4377-9435-14a71e2b699b)
+
+**Manage Projects**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/2f82596a-b1cc-45c4-b1cf-462166d6c8b1)
+
+**Manage Users and Groups**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/c512251f-6589-4d9a-a3f4-6399cbc48688)
+
+**Membership and Assignments**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/6c36d089-6881-473c-a614-e58ab42f3022)
+
+**Finishing up setting admin**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/59b4aa7e-e8a0-4ea5-986b-d595c8591d22)
+
 ### Tutorial 7: Multi-tenancy
 
+**Manage global resources**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/af7f1203-c98d-4507-bd06-9fd8721cb9ae)
+
+**Keypair**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/c577ed28-17ac-4d8b-8f7a-bcd8b29d878a)
+
 ### Tutorial 8: Network
+
+**Current Network Topology**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/2dd91fdd-da4c-4d06-92f8-04d4b4ef9382)
+
+**Manage Subnets and Networks**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/54ea6ee1-9aef-407f-b91e-304a33dd6103)
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/189850dd-a98d-4d62-aa4c-326aa682f293)
+
+**Manage Routers**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/5633d4cc-c0a8-447e-ba3a-d16bf3cfb4ce)
+
+Manage Floating IP
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/445fb572-4e99-4be9-9272-0d6248325570)
+
+**Manage Security Groups**
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/6a3216da-9be8-4cdb-9384-b7b84e35b852)
 
 ### Tutorial 9: Instance
 
