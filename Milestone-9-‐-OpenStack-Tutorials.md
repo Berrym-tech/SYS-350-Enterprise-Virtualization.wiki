@@ -204,4 +204,4 @@ Rest of Details in Video Submission
 
 # Reflection:
 
-
+We both had to do some troubleshooting via network routers but other than that, the tutorials went smoothly. We have all of our information stored in our Google Drive.
