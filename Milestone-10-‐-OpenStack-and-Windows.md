@@ -110,5 +110,6 @@ Instance:
 
 ### Reflection:
 
+The first part of the lab was smooth. We had some issues with creating the image. There was a bug during the installation process. Ryan helped us solve it and we got everything else completed successfully. The second deliverable took time but once the instance was up and running we were able to complete the assignment.
 
 
