@@ -25,6 +25,8 @@ Once in the IPMI navigate to remote control KVM
 After this is done boot to the UEFI: USB and install Windows (Don't forget to delete all the partitions)
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b0510cdf-cfe6-4048-b88b-d23cb6599a2d)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/106ab396-e764-48a8-8ba9-cbaf6210c25e)
+
 
 
 
