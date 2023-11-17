@@ -115,6 +115,9 @@ Instance:
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/f018537a-401e-4ed3-9468-9ade41ddb519)
 
+Decrypted password: Bc7W2kLRmYTqqK7g7hXV
+Username: Admin
+
 
 ### Reflection:
 
