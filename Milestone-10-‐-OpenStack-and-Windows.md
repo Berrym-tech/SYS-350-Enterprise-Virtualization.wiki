@@ -94,12 +94,18 @@ Get the instance Admin password.  Note this is fundamentally broken at the comma
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/9ae83cae-85ce-4a32-8e6c-f300408ed241)
 
-### Deliverable 2.  Provide a screenshot similar to the one below that shows:
+### Deliverable 2.  Provide a screenshot with these details:
 
 * Instance details with 
 * security groups, the two ip addresses
 * A remmina session to your instance 
 * and the remmina connections ip address.
+
+## Creating Image Via GUI
+
+Instance:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/137805729/6bd25eba-cc86-4be8-87cb-bcafe8419efa)
 
 
 ### Reflection:
