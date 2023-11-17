@@ -33,6 +33,8 @@ Once Windows Server 2019 is installed, Install the Role/Feature Hyper-V
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/8fd11c75-42ed-42a8-b785-26e3b1381a4e)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5b7f12d1-a1f7-4a9d-aebb-055b353d0c6d)
 
+Once Hyper-V is installed on the Supermicro, Run Hyper-V and start configuring it.
+
 
 
 
