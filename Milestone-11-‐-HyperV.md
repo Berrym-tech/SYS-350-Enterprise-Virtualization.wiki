@@ -11,5 +11,10 @@ After this is done Plug in a clean USB and run Rufus. After you run Rufus, selec
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/efeae9c7-0701-4b7f-8040-71bece8daae2)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/83ef9b80-05be-41b6-82a2-5491943e08c4)
 
-Once this is done 
+Once this is done, plug the bootable USB into your Supermicro. Once this is done login to your Supermicro's IPMI using the credentials given to you.
+
+* Username: cncs-sysadmin
+* Password: eRtlemOndfIr
+
+
 
