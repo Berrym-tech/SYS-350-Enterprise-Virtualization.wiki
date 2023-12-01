@@ -6,6 +6,10 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/43293c67-f847-47d3-97aa-17008bcb75d0)
+
+Deliverable 3:
+
 
 # Steps:
 
@@ -53,6 +57,22 @@ Now that Hyper-V has been set up we need to move on to Installing WAC. To do thi
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/677938ff-f2f3-4fe8-9bc1-2fd0ff884918)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bab55d13-b4a5-4659-bd53-7a0945ad41bd)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bfaf82ee-527d-4635-965f-d7d16e6c2990)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4c281194-fad0-4a12-a2ee-7e34aa3c3038)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/71765267-4214-435f-87f6-a4183cc20aaa)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c8af8cfe-1b33-4e04-86ed-108159aa8a95)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/daab2a6d-d0b0-4215-a82b-2f40d819128d)
 
+Click on your Gateway
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b1ee012d-ba3a-4715-a77b-b5515d38f90b)
+
+From here, scroll down to see if everything has been installed already
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e335c1e2-03ec-4670-90ec-5fc31ff294dd)
+
+Now you need to start making and configuring VM's
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/97c64747-0692-4940-a000-e9e6af785bad)
 
 
