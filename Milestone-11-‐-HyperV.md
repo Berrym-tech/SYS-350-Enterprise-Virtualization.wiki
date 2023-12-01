@@ -95,5 +95,9 @@ Now we need to download a Hyper-V VM from microsoft and install it on our Hyper-
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/26d176d8-0431-42df-97f8-91bdc11ca0b9)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bb7649ff-c281-4595-80b9-4fd9ba589f5b)
 
+Lastly configure pFSense
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/29bb2770-04c7-46ce-993f-47efb82e0699)
+
 
 
