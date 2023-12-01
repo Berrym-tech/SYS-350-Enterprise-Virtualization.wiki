@@ -98,6 +98,4 @@ Now we need to download a Hyper-V VM from microsoft and install it on our Hyper-
 Lastly configure pFSense
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/29bb2770-04c7-46ce-993f-47efb82e0699)
-
-
-
+<img width="751" alt="Screen Shot 2023-12-01 at 1 31 09 PM" src="https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e2872005-84a6-4182-a766-726c437bd719">
