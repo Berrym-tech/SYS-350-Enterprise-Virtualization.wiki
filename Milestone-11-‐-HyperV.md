@@ -49,8 +49,10 @@ Once Hyper-V is installed on the Supermicro, Run Hyper-V and start configuring i
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9ef601ae-6a2e-4eb3-be5b-574fc53c70e6)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1b675ea5-78b8-47f4-a64e-66c7ccb2a958)
 
-Now that Hyper-V has been set up we need to move on to Installing WAC
+Now that Hyper-V has been set up we need to move on to Installing WAC. To do this navigate to https://aka.ms/WACDownload and run the setup Wizard
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/677938ff-f2f3-4fe8-9bc1-2fd0ff884918)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/bab55d13-b4a5-4659-bd53-7a0945ad41bd)
 
 
 
