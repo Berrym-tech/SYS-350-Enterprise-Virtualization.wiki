@@ -74,5 +74,19 @@ From here, scroll down to see if everything has been installed already
 Now you need to start making and configuring VM's
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/97c64747-0692-4940-a000-e9e6af785bad)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/87d5f602-913d-476e-a8cf-ef92e434cf51)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/e169f8bf-94f5-4071-bdd1-23ee4d1c3e4d)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/082e95ea-15ad-41d6-9ff2-ec854ce51050)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b76cfcd5-ac28-4545-a8aa-5883be55b2cb)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4c84ec3a-5c5c-4b84-8987-6f0008c8bd62)
+
+Download the pFSense ISO from 192.168.7.241/isos and then browse to the ISO file and select it
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/19f60ab5-f4d9-488c-af88-86fa5dab8478)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/ae9a38d5-9d12-48e8-b3bf-f586ae489487)
+
+Now we need to download a Hyper-V VM from microsoft and install it on our Hyper-V Manager
+
+
 
 
