@@ -1,5 +1,12 @@
 # Deliverables:
 
+Deliverable 1:
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/3279470e-2430-4695-8828-cc139fe43816)
+
+Deliverable 2:
+
+
 # Steps:
 
 Install Rufus and then download the SERVER_19_x64_FA23 Windows server
@@ -34,6 +41,15 @@ Once Windows Server 2019 is installed, Install the Role/Feature Hyper-V
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5b7f12d1-a1f7-4a9d-aebb-055b353d0c6d)
 
 Once Hyper-V is installed on the Supermicro, Run Hyper-V and start configuring it.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2d056cbb-1b69-48d6-bb1a-37bea56405c7)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/d4c9687a-123c-45c3-9e7a-fa491597cfb0)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/fb89b911-2820-4592-861e-5a1fe5409144)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/ad9464a4-9a09-4e19-9524-2ab50128c5eb)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/9ef601ae-6a2e-4eb3-be5b-574fc53c70e6)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1b675ea5-78b8-47f4-a64e-66c7ccb2a958)
+
+Now that Hyper-V has been set up we need to move on to Installing WAC
 
 
 
