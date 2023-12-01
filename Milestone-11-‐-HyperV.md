@@ -88,6 +88,5 @@ Download the pFSense ISO from 192.168.7.241/isos and then browse to the ISO file
 Now we need to download a Hyper-V VM from microsoft and install it on our Hyper-V Manager. The download location is https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0c6fe041-0291-4710-9130-a8a8924e3375)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/c22d7343-f54f-4798-b812-0bcc54c56139)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2ef0c9dc-2d70-4a36-ace2-c4f05f487edc)
+
 
