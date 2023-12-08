@@ -10,6 +10,29 @@ Deliverable 2:
 
 Deliverable 3:
 
+* Stop-VM -VMName "Sonofubuntu" -Passthru | Get-VM
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1eaec471-b69e-4a13-96ee-8ee80507479c)
+
+Deliverable 4:
+
+* Start-VM -VMName "Sonofubuntu" -Passthu | Get-VM
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0b8cf3b8-39c7-40ba-82fe-33c06de27468)
+
+Deliverable 5:
+
+* Checkpoint-VM -VMName "Sonofubuntu"
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/aeed983f-dd84-4984-bffe-d0edff1951a2)
+
+Deliverable 6:
+
+* Connect-VMNetworkAdapter -VMName "Sonofubuntu" -Name "Network Adapter" -SwitchName LAN-Internal
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/abb8c48f-ee11-4230-b8fa-46898c2540fb)
+
+Deliverable 7:
 
 
 # Steps
