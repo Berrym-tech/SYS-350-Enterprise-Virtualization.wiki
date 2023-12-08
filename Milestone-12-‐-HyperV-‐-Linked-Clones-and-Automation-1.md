@@ -6,6 +6,10 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0babc843-5aeb-48ec-9c42-3a7d1ae6a1c0)
+
+Deliverable 3:
+
 
 
 # Steps
@@ -69,3 +73,26 @@ Now that you have made a new Drive, Create a new VM named Sonofubuntu
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/54bad905-65fc-4428-81a9-543eccc8a743)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/006afd44-897f-41d8-a954-e8b4bfd2417d)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a31e61b7-addc-4a89-bf49-e03390686285)
+
+Now figure out powershell commands to Start, Stop, take a checkpoint and switch Sonofubuntu to a new network.
+
+### Powershell Commands
+
+* Stop-VM -VMName "Sonofubuntu" -Passthru | Get-VM
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/1eaec471-b69e-4a13-96ee-8ee80507479c)
+
+* Start-VM -VMName "Sonofubuntu" -Passthu | Get-VM
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0b8cf3b8-39c7-40ba-82fe-33c06de27468)
+
+* Checkpoint-VM -VMName "Sonofubuntu"
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/aeed983f-dd84-4984-bffe-d0edff1951a2)
+
+* Connect-VMNetworkAdapter -VMName "Sonofubuntu" -Name "Network Adapter" -SwitchName LAN-Internal
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/abb8c48f-ee11-4230-b8fa-46898c2540fb)
+
+Now that this is done, Automate the creation of a new VM that is not using an Ubuntu OS.
+
