@@ -49,3 +49,11 @@ Navigate to where the VM file has been stored
 Once you have found the file, give it read only permissions
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/b8386903-34fa-4840-bc30-8ab923e25ec5)
+
+Once this has been done, navigate to the actions tab at the top and create a new Hard disk
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/094ad855-cb07-4821-8349-824e243e1f8a)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/82c9f15d-7577-4143-bb70-0b7fd3306955)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4efa47d8-bc64-4cb3-8311-006bbb3737bf)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/674e2e4d-df22-4796-89bb-50678d37d3a5)
+
