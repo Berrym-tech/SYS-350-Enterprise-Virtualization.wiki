@@ -34,6 +34,8 @@ Deliverable 6:
 
 Deliverable 7:
 
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a47851be-dd96-475c-9290-1475d935e7dd)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/2297ef1a-e75a-408a-b675-ab6acac41953)
 
 # Steps
 
@@ -117,5 +119,11 @@ Now figure out powershell commands to Start, Stop, take a checkpoint and switch 
 
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/abb8c48f-ee11-4230-b8fa-46898c2540fb)
 
-Now that this is done, Automate the creation of a new VM that is not using an Ubuntu OS.
+Now that this is done, Automate the creation of a new VM that is not using an Ubuntu OS. The first step is to download a Rocky ISO from the http://192.168.7.241/isos/
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/839d663e-9cb6-479b-9132-226c49b77daf)
+
+Once downloaded, run the command shown below to make a new VM.
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a47851be-dd96-475c-9290-1475d935e7dd)
 
