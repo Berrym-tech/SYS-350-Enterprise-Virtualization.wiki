@@ -56,4 +56,16 @@ Once this has been done, navigate to the actions tab at the top and create a new
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/82c9f15d-7577-4143-bb70-0b7fd3306955)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4efa47d8-bc64-4cb3-8311-006bbb3737bf)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/674e2e4d-df22-4796-89bb-50678d37d3a5)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/89d57098-d5f1-4eba-89b3-55f930f990c1)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/57914e3f-e5a4-429c-b3e1-ad57c1348cc6)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0f8b9d1e-6889-4385-8e43-46aec8e5b7af)
 
+Now that you have made a new Drive, Create a new VM named Sonofubuntu
+
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/ed27ed83-26c9-4b6a-ba49-c62d9c54133b)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/7c18bb42-5eac-4ef5-95ac-04e2cdc7c129)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/996c8854-0de4-496f-a3f3-e529cbb1b711)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/cff26234-656d-4a0d-b817-f2c785ada8b9)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/54bad905-65fc-4428-81a9-543eccc8a743)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/006afd44-897f-41d8-a954-e8b4bfd2417d)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/a31e61b7-addc-4a89-bf49-e03390686285)
