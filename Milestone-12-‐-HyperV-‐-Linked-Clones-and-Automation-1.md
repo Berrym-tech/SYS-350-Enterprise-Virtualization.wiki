@@ -55,7 +55,7 @@ Once this has been done, navigate to the actions tab at the top and create a new
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/094ad855-cb07-4821-8349-824e243e1f8a)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/82c9f15d-7577-4143-bb70-0b7fd3306955)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/4efa47d8-bc64-4cb3-8311-006bbb3737bf)
-![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/674e2e4d-df22-4796-89bb-50678d37d3a5)
+![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/5476cfbf-2bb2-4994-aa7b-0cb73d3049c7)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/89d57098-d5f1-4eba-89b3-55f930f990c1)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/57914e3f-e5a4-429c-b3e1-ad57c1348cc6)
 ![image](https://github.com/Berrym-tech/SYS-350-Enterprise-Virtualization/assets/71224774/0f8b9d1e-6889-4385-8e43-46aec8e5b7af)
